@@ -1,0 +1,103 @@
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+*.so
+
+# Virtual environments
+env/
+venv/
+.venv/
+ENV/
+venv.bak/
+
+# Packaging
+*.egg-info/
+*.egg
+.eggs/
+build/
+dist/
+pip-wheel-metadata/
+
+# Testing / coverage
+.pytest_cache/
+.tox/
+.nox/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# PyCharm / JetBrains
+.idea/
+
+# VS Code
+.vscode/
+
+# Logs and databases
+*.log
+logs/
+*.sqlite3
+*.db
+*.db-journal
+
+# Env files and secrets
+.env
+.env.*
+.env.local
+.envrc
+secrets.local
+
+# --- Node / Web / Svelte / Vite ---
+node_modules/
+apps/web/node_modules/
+/.svelte-kit/
+apps/web/.svelte-kit/
+.svelte-kit/
+.svelte/
+.vite/
+apps/web/.vite/
+dist/
+build/
+apps/web/dist/
+apps/web/build/
+public/build/
+/.cache/
+.parcel-cache/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+/.pnp.cjs
+/.pnp.js
+*.tsbuildinfo
+
+# Editor / OS misc
+*.swp
+*.swo
+*.bak
+*.tmp
+*.orig
+
+# IDE workspace
+*.code-workspace
+
+# Jupyter
+.ipynb_checkpoints
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+docker-compose.*.local.yml
+
+# Misc
+__pypackages__/
+.ropeproject/
+__pycache__/
