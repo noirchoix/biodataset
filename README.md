@@ -1,20 +1,22 @@
 # BioDataset Scout / NCBI Dataset Planner
 
-A niche bioinformatics dataset planning app. It does not accept large dataset uploads. Instead it maps a biological objective and identifier to safe NCBI Datasets v2 REST API calls, then generates reproducible acquisition and ingestion artifacts.
+A bioinformatics acquisition planner for NCBI Datasets v2 that infers biological domain and identifier type, ranks suitable endpoints, blocks unsafe bulk previews, and generates reproducible acquisition/ingestion artifacts rather than downloading large datasets blindly.
 
-## Features
+## Engineering profile
 
-- NCBI genome, gene, virus, taxonomy, BioSample and organelle planning
-- Endpoint recommendation with safe preview-first policy
-- Optional live preview for safe metadata/download-summary endpoints
-- Human-approved bulk download policy
-- README_DATA.md generation
-- dataset_manifest.json generation
-- ncbi_fetch_plan.py generation
-- DuckDB ingestion SQL sketch
-- Data quality checklist
-- Curl examples
-- Scientific data console UI
+This repository demonstrates:
+
+- Structured endpoint catalogue for genome, gene, virus, taxonomy, BioSample, and organelle resources
+- Intent and identifier inference across taxa, accessions, GeneIDs, symbols, and BioSamples
+- Preview-first safety policy that avoids heavy package downloads by default
+- Generated Python fetch plans, curl examples, dataset manifests, and quality checklists
+- Generated DuckDB ingestion SQL and separation of raw JSON, normalized JSONL, analytical tables, and sequence files
+- Checksums/provenance in acquisition manifests
+- FastAPI + Svelte planner interface
+
+## Reliability and scope
+
+The system is an acquisition planner and safe execution helper; it should not be described as a large-scale sequence processing pipeline or full bioinformatics analysis suite.
 
 ## Backend
 
